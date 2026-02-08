@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lee Sui Siang — Visual Storyteller</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.7;
+      letter-spacing: 0.3px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 24px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(12px);
+      z-index: 100;
+      font-size: 14px;
+    }
+
+    nav .logo {
+      font-weight: 500;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      opacity: 0.85;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      height: 100vh;
+      background: url("https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e") center/cover no-repeat;
+      display: flex;
+      align-items: flex-end;
+      padding: 80px 60px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 400;
+      max-width: 700px;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    /* ===== SECTION ===== */
+    section {
+      padding: 140px 60px;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 60px;
+      opacity: 0.9;
+    }
+
+    /* ===== PORTFOLIO ===== */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .portfolio-grid img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      transition: transform 0.6s ease, opacity 0.6s ease;
+    }
+
+    .portfolio-grid img:hover {
+      transform: scale(1.03);
+      opacity: 0.9;
+    }
+
+    /* ===== ABOUT ===== */
+    .about {
+      max-width: 760px;
+      font-size: 18px;
+      opacity: 0.85;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact p {
+      font-size: 18px;
+      margin-bottom: 14px;
+      opacity: 0.85;
+    }
+
+    footer {
+      padding: 60px;
+      text-align: center;
+      font-size: 13px;
+      opacity: 0.5;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 20px;
+      }
+      section {
+        padding: 100px 20px;
+      }
+      .hero {
+        padding: 60px 20px;
+      }
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">LEE SUI SIANG</div>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>Quiet moments, honest stories.</h1>
+      <p>Photography & Film based in Malaysia.</p>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work">
+    <h2>Selected Works</h2>
+    <div class="portfolio-grid">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+      <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+      <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b">
+      <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce">
+      <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <p>
+        I focus on realistic, emotional and story-driven visuals.
+        My work explores people, relationships and fleeting moments —
+        photographs that feel lived-in rather than staged.
+      </p>
+      <p style="margin-top:28px;">
+        Available for portrait, couple, event and video projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email — yourname@email.com</p>
+      <p>Instagram — @yourinstagram</p>
+      <p>WhatsApp — +60 xxxx xxxx</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Lee Sui Siang
+  </footer>
+
+</body>
+</html>
